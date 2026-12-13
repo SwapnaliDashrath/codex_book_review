@@ -1,0 +1,3 @@
+# ~/.codex/sensitive.config.toml  run with: codex --profile sensitive
+sandbox_mode = "read-only"         # look, don't touch, until I say so
+approval_policy = "on-request"     # every change needs my approval

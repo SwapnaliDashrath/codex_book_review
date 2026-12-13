@@ -1,0 +1,6 @@
+# ~/.codex/cleanup.config.toml    run with: codex --profile cleanup
+sandbox_mode = "workspace-write"
+approval_policy = "never"          # let it run; anything outside the sandbox just fails
+
+[sandbox_workspace_write]
+network_access = false

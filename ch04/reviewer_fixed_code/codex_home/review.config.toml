@@ -1,0 +1,3 @@
+# ~/.codex/review.config.toml     run with: codex --profile review
+sandbox_mode = "read-only"
+approval_policy = "never"          # read and report; never asks, never edits

@@ -1,0 +1,3 @@
+# /etc/codex/requirements.toml  (set by the organization; users cannot override it)
+allowed_sandbox_modes = ["read-only", "workspace-write"]   # never danger-full-access
+allowed_approval_policies = ["on-request"]                # always ask before leaving the sandbox
