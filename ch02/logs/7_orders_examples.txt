@@ -1,5 +1,0 @@
-# orders examples (no context / with context) with the TR changes, run as part of app/main.py
-$ pytest tests/test_orders.py -v
-tests/test_orders.py::test_orders_no_context_runs PASSED                 [ 50%]
-tests/test_orders.py::test_orders_with_context_limits_per_user PASSED    [100%]
-============================== 2 passed in 0.42s ===============================
