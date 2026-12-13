@@ -1,0 +1,2 @@
+{"verdict": "PASS", "findings": [
+ {"criterion": "Reset window", "problem": "Window is 15 minutes; the spec does not say if a password reset should also clear the counter.", "needs_human_judgment": true}]}

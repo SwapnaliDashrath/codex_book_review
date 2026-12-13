@@ -1,0 +1,2 @@
+{"verdict": "FAIL", "findings": [
+ {"criterion": "Limit holds across all instances", "problem": "Counter is kept in memory in each process, so with 3 instances a user gets 3 x 5 attempts. Use the shared Redis store.", "needs_human_judgment": false}]}
