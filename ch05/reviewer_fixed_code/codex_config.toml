@@ -1,0 +1,5 @@
+# .codex/config.toml
+
+[mcp_servers.issue_tracker]
+command = "issue-tracker-mcp-server"
+# the agent can now read issues through this connection
