@@ -1,0 +1,11 @@
+# chapter code with the TR changes (blue bold in the commented chapter)
+$ pytest tests/test_login_rate_limit.py -v
+tests/test_login_rate_limit.py::test_malformed_request_returns_422_not_500 PASSED [ 20%]
+tests/test_login_rate_limit.py::test_sixth_failed_attempt_is_blocked PASSED [ 40%]
+tests/test_login_rate_limit.py::test_successful_login_does_not_count_against_limit PASSED [ 60%]
+tests/test_login_rate_limit.py::test_success_resets_the_counter PASSED   [ 80%]
+tests/test_login_rate_limit.py::test_two_usernames_same_ip_have_independent_counters PASSED [100%]
+============================== 5 passed in 0.43s ===============================
+$ pytest tests/test_login_rate_limit.py -q   # second run, same Redis
+.....                                                                    [100%]
+5 passed in 0.49s

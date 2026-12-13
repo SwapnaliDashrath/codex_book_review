@@ -1,0 +1,15 @@
+$ python -m py_compile app/config.py
+$ python -m py_compile app/limiter.py
+  File "app/limiter.py", line 13
+    return True, max(retry_after, 0) return False, 0 
+                                     ^^^^^^
+SyntaxError: invalid syntax
+$ python -m py_compile app/main.py
+  File "app/main.py", line 5
+    from app.auth import authenticate app = FastAPI() 
+                                      ^^^
+SyntaxError: invalid syntax
+$ python -m py_compile orders_nocontext.py
+Sorry: IndentationError: expected an indented block after function definition on line 6 (orders_nocontext.py, line 7)
+$ python app/config.py
+NameError: name 'app' is not defined
