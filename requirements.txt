@@ -7,8 +7,6 @@ httpx
 pytest
 pytest-cov
 pyjwt
-mcp
 psycopg[binary]
 scikit-learn
 numpy
-python-docx

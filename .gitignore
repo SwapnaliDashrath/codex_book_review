@@ -1,21 +1,10 @@
-# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .coverage
 coverage.json
 .venv/
-venv/
-
-# Redis and run output
 dump.rdb
-from_doc/
 results.json
-
-# Editors and OS
 .DS_Store
-.idea/
-.vscode/
-
-# Packt manuscript files stay private
 *.docx
