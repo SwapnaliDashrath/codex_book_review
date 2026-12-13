@@ -1,0 +1,6 @@
+# what `body` actually contains
+{
+"username": "alice@example.com",
+"ip": "203.0.113.47",
+"token": "a3f9c2e1-reset-7b40-9d21-ef88ac551290"
+}

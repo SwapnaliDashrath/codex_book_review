@@ -1,0 +1,8 @@
+# Verification rules
+
+- Before you write tests, list the cases that could go wrong for this change.
+- Write one test for each risk case, not only the happy path.
+- Rate limiting: test two users on one IP, one user from many IPs, and Redis down.
+- Data migrations: test rows with missing values (for example, timestamps with no timezone).
+- Never log tokens, passwords or full request bodies. Log a hashed user reference instead.
+- Run `pytest -q` and paste the result. Do not report "done" while any test fails.
