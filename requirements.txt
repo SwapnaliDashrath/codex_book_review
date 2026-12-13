@@ -1,0 +1,14 @@
+# Python packages used across the chapter checks (Python 3.13)
+fastapi
+uvicorn
+pydantic-settings
+redis>=5
+httpx
+pytest
+pytest-cov
+pyjwt
+mcp
+psycopg[binary]
+scikit-learn
+numpy
+python-docx
